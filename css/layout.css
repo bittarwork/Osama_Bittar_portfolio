@@ -98,6 +98,211 @@
     transform: rotate(15deg);
 }
 
+/* Language Toggle Button */
+.lang-toggle {
+    width: 45px;
+    height: 45px;
+    border-radius: var(--radius-lg);
+    background: var(--bg-secondary);
+    border: 2px solid var(--primary-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+    font-weight: 700;
+    transition: all var(--transition-base);
+    font-family: inherit;
+    line-height: 1;
+}
+
+.lang-toggle:hover {
+    background: var(--primary-color);
+    color: var(--white);
+    transform: scale(1.1);
+}
+
+.lang-icon {
+    display: block;
+    font-family: 'Cairo', 'Poppins', sans-serif;
+}
+
+/* =====================
+   RTL Support (Arabic)
+   ===================== */
+[dir="rtl"] {
+    font-family: 'Cairo', 'Poppins', sans-serif;
+}
+
+[dir="rtl"] .nav-menu {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-extras {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-link::after {
+    left: auto;
+    right: 0;
+}
+
+[dir="rtl"] .hero-content {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .hero-text {
+    text-align: right;
+}
+
+[dir="rtl"] .hero-buttons {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .hero-social {
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .about-content {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .about-cards {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .about-text {
+    text-align: right;
+}
+
+[dir="rtl"] .highlight-item {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .about-actions {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .contact-content {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .contact-card {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+[dir="rtl"] .contact-social {
+    text-align: right;
+}
+
+[dir="rtl"] .social-links {
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .footer-content {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .footer-brand {
+    text-align: right;
+}
+
+[dir="rtl"] .footer-links {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .footer-col {
+    text-align: right;
+}
+
+[dir="rtl"] .timeline-content {
+    text-align: right;
+}
+
+[dir="rtl"] .timeline-header {
+    text-align: right;
+}
+
+[dir="rtl"] .timeline-tech {
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .cert-grid {
+    direction: rtl;
+}
+
+[dir="rtl"] .cert-card {
+    text-align: right;
+}
+
+[dir="rtl"] .section-subtitle {
+    letter-spacing: 0;
+}
+
+[dir="rtl"] .projects-cta {
+    text-align: center;
+}
+
+[dir="rtl"] .footer-bottom {
+    text-align: center;
+}
+
+[dir="rtl"] .section-header {
+    direction: rtl;
+}
+
+[dir="rtl"] .skills-category .category-header {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .skill-item {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .skill-info {
+    text-align: right;
+}
+
+[dir="rtl"] .project-header {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .project-features {
+    direction: rtl;
+}
+
+[dir="rtl"] .feature {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .contact-details {
+    text-align: right;
+}
+
+[dir="rtl"] .form-group label {
+    text-align: right;
+    display: block;
+}
+
+[dir="rtl"] .form-group input,
+[dir="rtl"] .form-group textarea {
+    text-align: right;
+    direction: rtl;
+}
+
+[dir="rtl"] .btn {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .scroll-top {
+    left: 2rem;
+    right: auto;
+}
+
 .hamburger {
     display: none;
     flex-direction: column;
