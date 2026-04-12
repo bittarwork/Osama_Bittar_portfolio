@@ -135,90 +135,119 @@
     font-family: 'Cairo', 'Poppins', sans-serif;
 }
 
-[dir="rtl"] .nav-menu {
-    flex-direction: row-reverse;
+/* =============================================
+   RTL Desktop rules (min-width: 769px)
+   Scoped to desktop so they don't override
+   the mobile-first layout rules.
+   ============================================= */
+@media (min-width: 769px) {
+    /* Nav */
+    [dir="rtl"] .nav-menu {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .nav-extras {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .nav-link::after {
+        left: auto;
+        right: 0;
+    }
+
+    /* Hero */
+    [dir="rtl"] .hero-text {
+        text-align: right;
+    }
+
+    [dir="rtl"] .hero-greeting {
+        flex-direction: row-reverse;
+        justify-content: flex-end;
+    }
+
+    [dir="rtl"] .hero-buttons {
+        flex-direction: row-reverse;
+        justify-content: flex-start;
+    }
+
+    [dir="rtl"] .hero-social {
+        justify-content: flex-end;
+    }
+
+    /* About */
+    [dir="rtl"] .about-text {
+        text-align: right;
+    }
+
+    [dir="rtl"] .highlight-item {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .about-actions {
+        flex-direction: row-reverse;
+        justify-content: flex-start;
+    }
+
+    /* Skills */
+    [dir="rtl"] .category-header {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .skill-item {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .skill-info {
+        text-align: right;
+    }
+
+    /* Projects */
+    [dir="rtl"] .project-header {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .feature {
+        flex-direction: row-reverse;
+    }
+
+    /* Contact */
+    [dir="rtl"] .contact-card {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .contact-details {
+        text-align: right;
+    }
+
+    [dir="rtl"] .contact-social {
+        text-align: right;
+    }
+
+    [dir="rtl"] .social-links {
+        justify-content: flex-end;
+    }
+
+    /* Footer */
+    [dir="rtl"] .footer-brand {
+        text-align: right;
+    }
+
+    [dir="rtl"] .footer-col {
+        text-align: right;
+    }
+
+    [dir="rtl"] .btn {
+        flex-direction: row-reverse;
+    }
 }
 
-[dir="rtl"] .nav-extras {
-    flex-direction: row-reverse;
-}
+/* =============================================
+   RTL rules that apply at ALL screen sizes
+   (text alignment, direction — safe to apply
+   on mobile too since they don't break layout)
+   ============================================= */
 
-[dir="rtl"] .nav-link::after {
-    left: auto;
-    right: 0;
-}
-
-[dir="rtl"] .hero-content {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .hero-text {
-    text-align: right;
-}
-
-[dir="rtl"] .hero-buttons {
-    flex-direction: row-reverse;
-    justify-content: flex-end;
-}
-
-[dir="rtl"] .hero-social {
-    justify-content: flex-end;
-}
-
-[dir="rtl"] .about-content {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .about-cards {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .about-text {
-    text-align: right;
-}
-
-[dir="rtl"] .highlight-item {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .about-actions {
-    flex-direction: row-reverse;
-    justify-content: flex-end;
-}
-
-[dir="rtl"] .contact-content {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .contact-card {
-    flex-direction: row-reverse;
-    text-align: right;
-}
-
-[dir="rtl"] .contact-social {
-    text-align: right;
-}
-
-[dir="rtl"] .social-links {
-    justify-content: flex-end;
-}
-
-[dir="rtl"] .footer-content {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .footer-brand {
-    text-align: right;
-}
-
-[dir="rtl"] .footer-links {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .footer-col {
-    text-align: right;
-}
-
+/* Timeline / Experience */
 [dir="rtl"] .timeline-content {
     text-align: right;
 }
@@ -231,58 +260,21 @@
     justify-content: flex-end;
 }
 
-[dir="rtl"] .cert-grid {
-    direction: rtl;
+[dir="rtl"] .timeline-description {
+    padding-left: 0;
+    padding-right: 1.5rem;
 }
 
+/* Certifications */
 [dir="rtl"] .cert-card {
     text-align: right;
 }
 
-[dir="rtl"] .section-subtitle {
-    letter-spacing: 0;
-}
-
-[dir="rtl"] .projects-cta {
-    text-align: center;
-}
-
-[dir="rtl"] .footer-bottom {
-    text-align: center;
-}
-
-[dir="rtl"] .section-header {
-    direction: rtl;
-}
-
-[dir="rtl"] .skills-category .category-header {
+[dir="rtl"] .cert-btn {
     flex-direction: row-reverse;
 }
 
-[dir="rtl"] .skill-item {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .skill-info {
-    text-align: right;
-}
-
-[dir="rtl"] .project-header {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .project-features {
-    direction: rtl;
-}
-
-[dir="rtl"] .feature {
-    flex-direction: row-reverse;
-}
-
-[dir="rtl"] .contact-details {
-    text-align: right;
-}
-
+/* Forms */
 [dir="rtl"] .form-group label {
     text-align: right;
     display: block;
@@ -294,8 +286,9 @@
     direction: rtl;
 }
 
-[dir="rtl"] .btn {
-    flex-direction: row-reverse;
+/* Misc */
+[dir="rtl"] .section-subtitle {
+    letter-spacing: 0;
 }
 
 [dir="rtl"] .scroll-top {

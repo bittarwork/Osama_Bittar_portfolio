@@ -2,7 +2,7 @@
    Utilities - Responsive, Helpers, Print
    ============================================ */
 
-/* Responsive Design */
+/* ---- Tablet (≤ 1024px) ---- */
 @media (max-width: 1024px) {
     :root {
         --container-padding: 1.5rem;
@@ -12,20 +12,24 @@
     .about-content,
     .contact-content {
         grid-template-columns: 1fr;
-        gap: 2rem;
+        gap: 2.5rem;
     }
 
+    /* Image goes above text on smaller screens */
     .hero-image {
         order: -1;
     }
 
     .image-wrapper {
-        width: 300px;
-        height: 300px;
+        width: 280px;
+        height: 280px;
+        margin: 0 auto;
     }
 
+    /* About cards: 3 columns stays until mobile */
     .about-cards {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
     }
 
     .timeline::before {
@@ -47,51 +51,155 @@
 
     .footer-content {
         grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+    }
+
+    .footer-col {
+        text-align: center;
     }
 }
 
+/* ---- Mobile (≤ 768px) ---- */
 @media (max-width: 768px) {
+    :root {
+        --container-padding: 1.25rem;
+    }
+
+    /* Slide-in nav menu */
     .nav-menu {
         position: fixed;
-        top: 80px;
+        top: 70px;
         left: -100%;
         width: 100%;
-        height: calc(100vh - 80px);
+        height: calc(100vh - 70px);
         background: var(--bg-primary);
         flex-direction: column;
-        padding: 2rem;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 2rem 1.5rem;
         box-shadow: var(--shadow-lg);
         transition: left var(--transition-base);
+        gap: 0.5rem;
+        overflow-y: auto;
     }
 
     .nav-menu.active {
         left: 0;
     }
 
+    .nav-link {
+        font-size: 1.125rem;
+        padding: 0.75rem 1.5rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Reduce nav extras spacing */
+    .nav-extras {
+        gap: 0.5rem;
+    }
+
+    .theme-toggle,
+    .lang-toggle {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
     .hamburger {
         display: flex;
     }
 
-    .hero-buttons {
-        flex-direction: column;
+    /* Hero adjustments */
+    .hero {
+        padding: 6rem 0 3rem;
+        text-align: center;
     }
 
+    .hero-greeting {
+        justify-content: center;
+    }
+
+    .hero-title {
+        justify-content: center;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+
+    .hero-social {
+        justify-content: center;
+    }
+
+    .image-wrapper {
+        width: 220px;
+        height: 220px;
+    }
+
+    /* Skills */
     .skills-grid {
         grid-template-columns: 1fr;
     }
 
+    .skills-category {
+        padding: 1.5rem;
+    }
+
+    /* Projects */
     .projects-grid {
         grid-template-columns: 1fr;
     }
 
+    /* About cards: 1 column on mobile */
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    /* Footer */
     .footer-links {
         grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .footer-col {
+        text-align: center;
+    }
+
+    /* Timeline */
+    .timeline-content {
+        padding: 1.25rem;
+    }
+
+    /* Contact */
+    .contact-card {
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .contact-form {
+        padding: 1.5rem;
     }
 }
 
+/* ---- Small Mobile (≤ 480px) ---- */
 @media (max-width: 480px) {
     :root {
         --container-padding: 1rem;
+    }
+
+    section {
+        padding: 3rem 0;
     }
 
     .hero {
@@ -99,33 +207,132 @@
     }
 
     .image-wrapper {
-        width: 250px;
-        height: 250px;
+        width: 180px;
+        height: 180px;
     }
 
     .section-header {
         margin-bottom: 2rem;
     }
 
-    section {
-        padding: 3rem 0;
-    }
-
-    .about-cards {
-        gap: 1rem;
-    }
-
+    /* Skill items stack vertically */
     .skill-item {
         flex-direction: column;
         text-align: center;
+        gap: 0.75rem;
     }
 
+    .skill-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.4rem;
+        margin: 0 auto;
+    }
+
+    .skill-info {
+        width: 100%;
+    }
+
+    /* Timeline */
     .timeline-content {
-        padding: 1.5rem;
+        padding: 1rem;
     }
 
+    .timeline-tech {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    /* Contact form */
     .contact-form {
+        padding: 1.25rem;
+    }
+
+    /* About card compact */
+    .about-card {
+        padding: 1.25rem;
+    }
+
+    /* Certification grid */
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Project cards */
+    .project-features {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    /* Tech tags smaller */
+    .tech-tag {
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+    }
+
+    /* Tech stack padding */
+    .tech-stack {
         padding: 1.5rem;
+    }
+}
+
+/* ---- RTL Mobile Fixes ---- */
+@media (max-width: 768px) {
+    [dir="rtl"] .nav-menu {
+        left: auto;
+        right: -100%;
+        transition: right var(--transition-base);
+    }
+
+    [dir="rtl"] .nav-menu.active {
+        right: 0;
+    }
+
+    [dir="rtl"] .hero {
+        text-align: center;
+    }
+
+    [dir="rtl"] .hero-text {
+        text-align: center;
+    }
+
+    [dir="rtl"] .hero-buttons {
+        align-items: center;
+    }
+
+    [dir="rtl"] .hero-social {
+        justify-content: center;
+    }
+
+    [dir="rtl"] .about-text {
+        text-align: right;
+    }
+}
+
+/* ---- Utility Classes ---- */
+.text-center { text-align: center; }
+.text-left   { text-align: left; }
+.text-right  { text-align: right; }
+
+.d-none  { display: none; }
+.d-block { display: block; }
+.d-flex  { display: flex; }
+.d-grid  { display: grid; }
+
+.mt-1 { margin-top: var(--spacing-sm); }
+.mt-2 { margin-top: var(--spacing-md); }
+.mt-3 { margin-top: var(--spacing-lg); }
+.mb-1 { margin-bottom: var(--spacing-sm); }
+.mb-2 { margin-bottom: var(--spacing-md); }
+.mb-3 { margin-bottom: var(--spacing-lg); }
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .scroll-top,
+    .hero-social,
+    .contact-form {
+        display: none;
     }
 }
 
