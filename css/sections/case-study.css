@@ -1,0 +1,139 @@
+/* Case study pages share the homepage tokens and navbar. */
+
+.case-study {
+    padding: 7.5rem 0 4rem;
+}
+
+.case-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.case-kicker {
+    color: var(--primary-color);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.case-study h1 {
+    margin: 0.4rem 0 0.75rem;
+    max-width: 16ch;
+}
+
+.case-lead {
+    max-width: 68ch;
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+}
+
+.case-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 1.5rem 0 2.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.case-facts li {
+    padding: 0.45rem 0.85rem;
+    border-radius: var(--radius-full);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.case-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.case-panel {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-2xl);
+    padding: 1.5rem;
+}
+
+.case-panel h2 {
+    font-size: clamp(1.35rem, 2vw, 1.75rem);
+    margin-bottom: 0.75rem;
+}
+
+.case-panel p + p,
+.case-panel ul {
+    margin-top: 0.75rem;
+}
+
+.case-panel ul {
+    padding-left: 1.1rem;
+}
+
+[dir="rtl"] .case-panel ul {
+    padding-left: 0;
+    padding-right: 1.1rem;
+}
+
+.case-panel li + li {
+    margin-top: 0.4rem;
+}
+
+.arch {
+    width: 100%;
+    height: auto;
+}
+
+.arch text {
+    fill: var(--text-primary);
+    font-family: var(--font-primary);
+    font-size: 13px;
+}
+
+.flow {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.flow-step {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem;
+    align-items: start;
+}
+
+.flow-step strong {
+    display: block;
+}
+
+.flow-index {
+    width: 2rem;
+    height: 2rem;
+    border-radius: var(--radius-full);
+    display: grid;
+    place-items: center;
+    background: var(--gradient-primary);
+    color: var(--white);
+    font-family: var(--font-code);
+    font-size: 0.8rem;
+}
+
+.case-note {
+    margin-top: 1.5rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 860px) {
+    .case-grid {
+        grid-template-columns: 1fr;
+    }
+}

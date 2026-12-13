@@ -7,8 +7,8 @@
 const CONFIG = {
     profile: { email: 'bittar.work@gmail.com' },
     emailjs: { serviceId: 'service_demtupw', templateId: 'template_ewrpd6m' },
-    typingTitles: ['Full Stack Developer', 'MERN Stack Specialist', 'Backend Architect', 'ERP Systems Expert', 'Web Development Instructor'],
-    typingTitlesAr: ['مطور Full Stack', 'متخصص MERN Stack', 'مهندس Backend', 'خبير أنظمة ERP', 'مدرب تطوير الويب'],
+    typingTitles: ['Software Engineer', 'Product Builder', 'Founder, Deltra Academy', 'Technical Instructor'],
+    typingTitlesAr: ['مهندس برمجيات', 'بنّاء منتجات', 'مؤسس دلتر أكاديمي', 'مدرب تقني'],
     particlesColor: '#6366f1',
 };
 
@@ -25,9 +25,15 @@ const TRANSLATIONS = {
 
         // Hero
         'hero.greeting': 'مرحباً، أنا',
-        'hero.description': 'متخصص في بناء أنظمة ERP على مستوى المؤسسات، ولوحات التحكم الإدارية، والتطبيقات المتكاملة باستخدام MERN Stack. أحوّل متطلبات الأعمال المعقدة إلى حلول برمجية أنيقة وجاهزة للإنتاج.',
+        'hero.role': 'مؤسس دلتر أكاديمي · مدرب تقني',
+        'hero.description': 'أصمم الأنظمة وأبنيها وأشغّلها لحل مسائل عمل حقيقية، من منصة أكاديمية إلى أنظمة ذكاء محلية للعمل اليومي.',
         'hero.btn.work': 'أعمالي',
+        'hero.btn.cv': 'تحميل السيرة',
         'hero.btn.contact': 'تواصل معي',
+        'hero.step1': 'أفهم',
+        'hero.step2': 'أصمم',
+        'hero.step3': 'أبني',
+        'hero.step4': 'أشغّل',
 
         // About
         'about.subtitle': 'تعرّف عليّ أكثر',
@@ -37,27 +43,34 @@ const TRANSLATIONS = {
         'about.card1.p': 'بكالوريوس هندسة تقنية المعلومات',
         'about.card1.span': 'الجامعة الافتراضية السورية',
         'about.card2.title': 'الخبرة',
-        'about.card2.p': '+4 سنوات احترافية',
-        'about.card2.span': 'تطوير Full Stack',
-        'about.card3.title': 'المشاريع',
-        'about.card3.p': '+15 مشروع منجز',
-        'about.card3.span': 'أنظمة مؤسسية',
-        'about.text1': 'أنا <strong>مطور Full Stack</strong> بخبرة 4 سنوات عملية في تصميم وتسليم تطبيقات ويب احترافية باستخدام MERN Stack.',
-        'about.text2': 'تخصصي في بناء <strong>أنظمة ERP على مستوى المؤسسات</strong>، ولوحات التحكم الإدارية، والبنى التحتية للخوادم القابلة للتوسع. أتخصص في تحويل متطلبات الأعمال المعقدة إلى حلول برمجية آمنة وقابلة للصيانة.',
-        'about.text3': 'بالإضافة إلى التطوير، أنا شغوف بـ<strong>التدريس والإرشاد</strong>. دربت أكثر من 50 طالباً عبر مؤسسات متعددة تشمل New Horizons وAga Khan Foundation وUNRWA، مساعداً إياهم في بناء مشاريع حقيقية والدخول إلى سوق التقنية.',
-        'about.highlight1': 'خبير في تصميم RESTful API وتوثيق JWT',
-        'about.highlight2': 'متخصص في أنظمة التحكم بالوصول المبني على الأدوار (RBAC)',
-        'about.highlight3': 'أساس متين في معمارية MVC وأنماط التصميم',
-        'about.highlight4': 'خبرة في التطبيقات الآنية باستخدام Socket.io',
+        'about.card2.p': 'منذ 2021',
+        'about.card2.span': 'منتجات وعملاء وتدريس',
+        'about.card3.title': 'المنتج',
+        'about.card3.p': 'دلتر أكاديمي',
+        'about.card3.span': 'أسستها وبنيتها وأشغّلها',
+        'about.text1': 'أنا <strong>مهندس برمجيات</strong> آخذ مسألة العمل من التصميم إلى التنفيذ والنشر ثم الصيانة.',
+        'about.text2': 'أوضح مثال هو <strong>دلتر أكاديمي</strong>، المعهد الذي أسسته. بنيت نظام التعلم والقبول والصفوف المباشرة والمالية والنشر، وما زلت أديره.',
+        'about.text3': 'أدرّس أيضاً. المسار الموثق هو برنامج ويب من <strong>85 ساعة</strong> في HTML وCSS وJavaScript وReact وNode.js، مع نيوهورايزونز سوريا وC-Edvisor ومؤسسة الآغا خان والأونروا. سيرتي تسجّل حوالي 750 طالباً عبر هذه البرامج.',
+        'about.highlight1': 'أنظمة أدوار وسجلات تدقيق ونماذج PostgreSQL',
+        'about.highlight2': 'نماذج لغة محلية وتفريغ صوت لمسارات عمل حقيقية',
+        'about.highlight3': 'Docker وLinux ومسار نشر على VPS أصونه بنفسي',
+        'about.highlight4': 'تدريس نفس مسار الويب الذي أستخدمه لشحن المنتجات',
         'about.btn.cv': 'تحميل السيرة الذاتية',
         'about.btn.contact': 'تواصل معي',
 
         // Skills
         'skills.subtitle': 'خبراتي',
         'skills.title': 'المهارات التقنية',
-        'skills.cat1': 'تطوير الواجهة الأمامية',
-        'skills.cat2': 'تطوير الواجهة الخلفية',
-        'skills.cat3': 'الأدوات والتقنيات',
+        'skills.cat1': 'هندسة الواجهة',
+        'skills.cat2': 'الخادم والبيانات',
+        'skills.cat3': 'الذكاء والأتمتة',
+        'skills.cat4': 'البنية التحتية',
+        'skills.where.deltra': 'دلتر أكاديمي',
+        'skills.where.both': 'المنتجات والواجهات الأقدم',
+        'skills.where.local': 'المساعد المحلي',
+        'skills.where.earlier': 'واجهات عامة أقدم',
+        'skills.where.bakery': 'تطبيق المخبز، قيد البناء',
+        'skills.where.optional': 'اختياري عند وجود مفتاح',
         'skills.stack': 'مجموعتي التقنية',
         'skills.level.expert': 'خبير',
         'skills.level.advanced': 'متقدم',
@@ -66,7 +79,45 @@ const TRANSLATIONS = {
         // Projects
         'projects.subtitle': 'أعمالي',
         'projects.title': 'المشاريع المميزة',
-        'projects.description': 'عرض لتطبيقات وأنظمة على مستوى المؤسسات قمت ببنائها',
+        'projects.description': 'منتجات أشغّلها، وأنظمة تبقى على جهاز محلي، وأعمال أقدم موضّحة بهذه الصفة.',
+        'projects.filter.all': 'الكل',
+        'projects.filter.product': 'منتجات',
+        'projects.filter.ai': 'ذكاء',
+        'projects.filter.progress': 'قيد البناء',
+        'projects.filter.demo': 'عروض',
+        'projects.filter.earlier': 'أقدم',
+        'projects.search': 'ابحث في المشاريع',
+        'projects.empty': 'لا مشاريع تطابق هذا التصفية.',
+        'projects.case': 'دراسة الحالة',
+        'projects.deltra.type': 'منصة تعليم',
+        'projects.deltra.status': 'أسستها وأشغّلها',
+        'projects.deltra.desc': 'نظام تشغيل الأكاديمية التي أسستها. التعلم والقبول والصفوف المباشرة والتقييم والمالية والموقع العام، بنيتها وأصونها.',
+        'projects.ai.name': 'خدمة عملاء بالذكاء',
+        'projects.ai.type': 'مساعد حجز',
+        'projects.ai.status': 'يعمل محلياً',
+        'projects.ai.desc': 'مسار واحد لواتساب وإنستغرام وماسنجر. نموذج محلي يجمع الحجز والسعر بالليرة السورية. المشرف يؤكد. الصور غير مفهومة.',
+        'projects.life.type': 'مساعد مالي شخصي',
+        'projects.life.status': 'أداة شخصية',
+        'projects.life.desc': 'بوت تيليغرام خاص. النص العربي أو الرسالة الصوتية تصبح سطراً في Excel للدخل والصرف والديون وميزانية الشهر. النموذج يعمل على جهازي.',
+        'projects.gofast.type': 'تاكسي وتوصيل',
+        'projects.gofast.status': 'قيد البناء',
+        'projects.gofast.desc': 'بناء مشترك لدمشق. أملك مسار المطعم والسائق. طلب تاكسي الزبون وقبول المطعم موجودان. التتبع الحي ولوحة الإدارة غير موجودين.',
+        'projects.emp.type': 'سجلات العاملين',
+        'projects.emp.status': 'عرض للملف المهني',
+        'projects.emp.desc': 'حضور وعقود وسحوبات مواد وأجر محسوب من الساعات، مع استيراد حضور ZKTeco. المستودع يقدّمه كعرض مفصّل، لا كمنتج مكتمل.',
+        'projects.auto.name': 'سوق قطع السيارات',
+        'projects.auto.type': 'عرض تجارة إلكترونية',
+        'projects.auto.desc': 'واجهة متجر عامة بتكامل OpenAI. المستودع يقول إنها عرض للملف المهني وليست جاهزة للإنتاج.',
+        'projects.bakery.name': 'توزيع المخبز',
+        'projects.bakery.type': 'تشغيل',
+        'projects.bakery.desc': 'طلبات وأرصدة محلات ومرتجعات وشاشة هاتف للموزّع. مبني من أوراق جولات حقيقية. غير منشور، ولا عرض عام.',
+        'projects.earlier.type': 'مستودع أقدم',
+        'projects.earlier.status': 'مصدر عام',
+        'projects.altro.desc': 'مستودع أقدم للموارد البشرية والحضور. أبقيه كتاريخ للمصدر، لا كمنتج أشغّله اليوم.',
+        'projects.blue.desc': 'تطبيق طلبات خدمة مياه للسعودية: React وNode.js وMongoDB ولوحة إدارة. مصدر عام، ولا أدّعي هنا أنه نظام إنتاج.',
+        'projects.eco.desc': 'تطبيق إعادة تدوير لطلبات الاستلام ومزادات المواد. مصدر عام من مرحلة أقدم.',
+        'projects.cta.text': 'تريد رؤية المزيد؟',
+        'projects.cta.btn': 'عرض كل المشاريع على GitHub',
         'projects.p1.type': 'نظام ERP',
         'projects.p1.desc': 'نظام شامل لإدارة حضور الموظفين وعقودهم مع تكامل بصمة الإصبع. يشمل حسابات الرواتب وإدارة الورديات ولوحات التقارير التفصيلية.',
         'projects.p1.f1': 'تكامل البصمة البيومترية',
@@ -99,22 +150,24 @@ const TRANSLATIONS = {
         // Experience
         'exp.subtitle': 'مسيرتي',
         'exp.title': 'الخبرة والتعليم',
-        'exp.job1.title': 'مطور Full Stack',
-        'exp.job1.company': 'RQT - دمشق، سوريا',
-        'exp.job1.date': 'أبريل 2024 - ديسمبر 2025',
-        'exp.job1.l1': 'صممت وطورت نظام ERP مخصصاً لإدارة المستودعات والتوزيع',
-        'exp.job1.l2': 'بنيت نظام مراقبة حضور الموظفين والرواتب مع تكامل الأجهزة البيومترية (5 أجهزة مسح)',
-        'exp.job1.l3': 'طورت منصة إدارة طلبات الخدمة الآنية لشركة صيانة مياه سعودية',
-        'exp.job1.l4': 'نفذت نظام تجارة إلكترونية متكامل داخل منصة الخدمة',
-        'exp.job1.l5': 'طبقت معمارية MVC لضمان قابلية التوسع وسهولة الصيانة',
+        'exp.deltra.title': 'مؤسس ومهندس برمجيات',
+        'exp.deltra.company': 'دلتر أكاديمي — دمشق',
+        'exp.deltra.date': '2026 — حتى الآن',
+        'exp.deltra.l1': 'أسست الأكاديمية وبنيت المنصة التي تدير القبول والدفعات والصفوف المباشرة والاختبارات والشهادات والمالية.',
+        'exp.deltra.l2': 'أشحن تطبيق الويب والواجهة البرمجية وقاعدة البيانات والنشر على VPS بنفسي.',
+        'exp.deltra.l3': 'أدرّس تطوير الويب بالتوازي، بما فيه مسار 85 ساعة في HTML وCSS وJavaScript وReact وNode.js.',
+        'exp.job1.title': 'أخصائي أنظمة إدارية',
+        'exp.job1.company': 'RQT — دمشق',
+        'exp.job1.date': 'نيسان 2024 — كانون الأول 2025',
+        'exp.job1.l1': 'شغّلت نظام المستودعات والتوزيع، ونظام الرواتب والحضور الموصول بخمسة أجهزة بيومترية.',
+        'exp.job1.l2': 'أدرت منصة طلبات خدمة آنية وصلاحيات المستخدمين ومسارات العمل.',
         'exp.job2.title': 'مدرب تطوير الويب',
         'exp.job2.company': 'مؤسسات متعددة',
         'exp.job2.date': 'فبراير 2024 - حتى الآن',
-        'exp.job2.l1': '<strong>New Horizons Syria:</strong> قدمت أكثر من 15 دورة احترافية في React وPHP وتطوير Full Stack',
-        'exp.job2.l2': '<strong>مؤسسة آغا خان (AKDN):</strong> أجريت معسكرَين تدريبيَين مكثفَين لأكثر من 50 طالباً',
-        'exp.job2.l3': '<strong>UNRWA:</strong> قدمت ندوات ورش عمل تقنية في تقنيات الويب',
-        'exp.job2.l4': '<strong>منصة C-Edvisor:</strong> وفرت برامج تدريب عبر الإنترنت والحضور',
-        'exp.job2.l5': 'أشرفت على مشاريع التخرج والتحضير المهني لدخول سوق العمل',
+        'exp.job2.l1': '<strong>نيوهورايزونز سوريا</strong> (شباط 2024 — حتى الآن) و<strong>C-Edvisor</strong> (تموز 2024 — حتى الآن): مسار 85 ساعة في HTML وCSS وJavaScript وReact وNode.js.',
+        'exp.job2.l2': '<strong>مؤسسة الآغا خان</strong> (تشرين الأول 2024 — نيسان 2025): دورتان مكثفتان.',
+        'exp.job2.l3': '<strong>الأونروا</strong> (تشرين الأول 2025): ندوات وورش عملية.',
+        'exp.job2.l4': 'سيرتي تسجّل حوالي 750 طالباً عبر هذه البرامج، ومتابعة بأن حوالي 80 وجدوا عملاً.',
         'exp.job3.title': 'مطور ويب / متخصص تجارة إلكترونية',
         'exp.job3.company': 'Concept Art Digital Agency - دمشق',
         'exp.job3.date': 'أكتوبر 2023 - أبريل 2024',
@@ -122,17 +175,15 @@ const TRANSLATIONS = {
         'exp.job3.l2': 'بنيت مواقع ثابتة ومبنية على React لعملاء متنوعين',
         'exp.job3.l3': 'نفذت صفحات هبوط تسويقية مع تركيز على الأداء',
         'exp.job3.l4': 'تعاونت مع فرق التسويق لتحسين تجربة المستخدم ورفع معدل التحويل',
-        'exp.job4.title': 'صاحب عمل',
-        'exp.job4.company': 'عمل حر - دمشق',
-        'exp.job4.date': 'ديسمبر 2020 - حتى الآن',
-        'exp.job4.l1': 'أدرت جميع عمليات الأعمال والشؤون المالية وخدمة العملاء',
-        'exp.job4.l2': 'تعاملت مع الميزانية وإدارة الموردين والقرارات التشغيلية اليومية',
-        'exp.job4.l3': 'طورت عمليات الأعمال وتحسين سير العمل',
+        'exp.job4.title': 'مهندس برمجيات مستقل',
+        'exp.job4.company': 'دمشق، وعملاء عن بعد',
+        'exp.job4.date': '2021 — حتى الآن',
+        'exp.job4.l1': 'أنظمة متكاملة منذ 2022، منها منصة الأكاديمية وأدوات لعملاء في سوريا والسعودية.',
+        'exp.job4.l2': 'المستودعات العامة الأقدم تغطي سجلات العاملين وطلبات المياه وإعادة التدوير وعرض قطع السيارات.',
         'exp.edu.title': 'بكالوريوس هندسة تقنية المعلومات',
         'exp.edu.company': 'الجامعة الافتراضية السورية - دمشق',
-        'exp.edu.l1': 'تركيز على هندسة البرمجيات وقواعد البيانات وتقنيات الويب',
-        'exp.edu.l2': 'أنجزت مشاريع تشمل تصميم الأنظمة وتطوير التطبيقات',
-        'exp.edu.l3': 'أساس متين في الخوارزميات وهياكل البيانات ومعمارية البرمجيات',
+        'exp.edu.l1': 'هندسة البرمجيات وقواعد البيانات وتقنيات الويب.',
+        'exp.edu.l2': 'وثيقة الشهادة لم تصدر بعد.',
         'exp.certs.title': 'الشهادات',
         'exp.certs.c1.name': 'هندسة البرمجيات',
         'exp.certs.c2.name': 'تطوير البرمجيات مفتوحة المصدر',
@@ -163,11 +214,11 @@ const TRANSLATIONS = {
         'contact.form.send': 'إرسال الرسالة',
 
         // Footer
-        'footer.brand': 'مطور Full Stack متخصص في MERN Stack والأنظمة المؤسسية',
+        'footer.brand': 'مهندس برمجيات. مؤسس دلتر أكاديمي. مدرب تقني.',
         'footer.quickLinks': 'روابط سريعة',
         'footer.contact': 'تواصل',
         'footer.social': 'التواصل الاجتماعي',
-        'footer.copy': '© 2026 أسامة بطار. جميع الحقوق محفوظة.',
+        'footer.copy': '© 2026 محمد أسامة بيطار. جميع الحقوق محفوظة.',
     }
 };
 
@@ -246,6 +297,11 @@ const applyLanguage = (lang) => {
         });
     }
 
+    document.querySelectorAll('[data-en]').forEach((el) => {
+        const value = isAr ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+        if (value) el.textContent = value;
+    });
+
     // Signal language to typing animation
     window._i18nLang = lang;
 };
@@ -266,7 +322,9 @@ const initPreloader = () => {
 const initTheme = () => {
     const themeToggle = document.getElementById('themeToggle');
     if (!themeToggle) return;
-    const currentTheme = localStorage.getItem('theme') || 'light';
+    const storedTheme = localStorage.getItem('theme');
+    const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    const currentTheme = storedTheme || preferredTheme;
     document.documentElement.setAttribute('data-theme', currentTheme);
 
     const updateThemeIcon = () => {
@@ -394,20 +452,22 @@ const initTyping = () => {
 // ===== Particles.js =====
 const initParticles = () => {
     if (typeof particlesJS === 'undefined') return;
+    if (!document.getElementById('particles-js')) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const color = CONFIG.particlesColor || '#6366f1';
     particlesJS('particles-js', {
         particles: {
-            number: { value: 80, density: { enable: true, value_area: 800 } },
+            number: { value: 36, density: { enable: true, value_area: 900 } },
             color: { value: color },
             shape: { type: 'circle', stroke: { width: 0, color: '#000000' } },
-            opacity: { value: 0.5, random: false, anim: { enable: false } },
+            opacity: { value: 0.35, random: false, anim: { enable: false } },
             size: { value: 3, random: true, anim: { enable: false } },
             line_linked: { enable: true, distance: 150, color: color, opacity: 0.4, width: 1 },
-            move: { enable: true, speed: 2, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false },
+            move: { enable: true, speed: 1.1, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false },
         },
         interactivity: {
             detect_on: 'canvas',
-            events: { onhover: { enable: true, mode: 'grab' }, onclick: { enable: true, mode: 'push' }, resize: true },
+            events: { onhover: { enable: true, mode: 'grab' }, onclick: { enable: false, mode: 'push' }, resize: true },
             modes: { grab: { distance: 140, line_linked: { opacity: 1 } }, push: { particles_nb: 4 } },
         },
         retina_detect: true,
@@ -465,7 +525,8 @@ const initContactForm = () => {
         const originalText = submitBtn && submitBtn.querySelector('span') ? submitBtn.querySelector('span').textContent : 'Send Message';
 
         submitBtn.disabled = true;
-        if (submitBtn.querySelector('span')) submitBtn.querySelector('span').textContent = 'Sending...';
+        const arabicUi = window._i18nLang === 'ar';
+        if (submitBtn.querySelector('span')) submitBtn.querySelector('span').textContent = arabicUi ? 'جارٍ الإرسال...' : 'Sending...';
         if (submitBtn.querySelector('i')) submitBtn.querySelector('i').className = 'fas fa-spinner fa-spin';
 
         const formData = {
@@ -479,16 +540,16 @@ const initContactForm = () => {
         try {
             if (typeof emailjs !== 'undefined') {
                 await emailjs.send(CONFIG.emailjs.serviceId, CONFIG.emailjs.templateId, formData);
-                showNotification("Message sent successfully! I'll get back to you soon.", 'success');
+                showNotification(arabicUi ? 'وصلت الرسالة. سأعود إليك.' : "Message sent successfully! I'll get back to you soon.", 'success');
                 contactForm.reset();
             } else {
                 const mailtoLink = 'mailto:' + CONFIG.profile.email + '?subject=' + encodeURIComponent(formData.subject) + '&body=' + encodeURIComponent('From: ' + formData.from_name + ' (' + formData.from_email + ')\n\n' + formData.message);
                 window.location.href = mailtoLink;
-                showNotification('Opening your email client...', 'success');
+                showNotification(arabicUi ? 'جارٍ فتح بريدك...' : 'Opening your email client...', 'success');
             }
         } catch (error) {
             console.error('Email send error:', error);
-            showNotification('Failed to send via form. Opening email client...', 'error');
+            showNotification(arabicUi ? 'تعذر الإرسال. سأفتح بريدك.' : 'Failed to send via form. Opening email client...', 'error');
             const mailtoLink = 'mailto:' + CONFIG.profile.email + '?subject=' + encodeURIComponent(formData.subject) + '&body=' + encodeURIComponent('From: ' + formData.from_name + ' (' + formData.from_email + ')\n\n' + formData.message);
             setTimeout(function () { window.location.href = mailtoLink; }, 2000);
         } finally {
@@ -497,6 +558,45 @@ const initContactForm = () => {
             if (submitBtn.querySelector('i')) submitBtn.querySelector('i').className = 'fas fa-paper-plane';
         }
     });
+};
+
+// ===== Project filters =====
+const initProjectFilters = () => {
+    const grid = document.querySelector('.projects-grid');
+    if (!grid) return;
+    const cards = Array.from(grid.querySelectorAll('[data-kind]'));
+    const buttons = Array.from(document.querySelectorAll('.filter-btn'));
+    const search = document.getElementById('projectSearch');
+    const empty = document.getElementById('projectsEmpty');
+    let filter = 'all';
+
+    const apply = () => {
+        const query = (search && search.value ? search.value : '').trim().toLowerCase();
+        let shown = 0;
+        cards.forEach((card) => {
+            const kinds = (card.dataset.kind || '').split(/\s+/);
+            const haystack = ((card.dataset.search || '') + ' ' + card.textContent).toLowerCase();
+            const kindOk = filter === 'all' || kinds.indexOf(filter) !== -1;
+            const textOk = !query || haystack.indexOf(query) !== -1;
+            const visible = kindOk && textOk;
+            card.hidden = !visible;
+            if (visible) shown += 1;
+        });
+        if (empty) empty.hidden = shown !== 0;
+    };
+
+    buttons.forEach((button) => {
+        button.addEventListener('click', () => {
+            filter = button.dataset.filter || 'all';
+            buttons.forEach((item) => {
+                const active = item === button;
+                item.classList.toggle('is-active', active);
+                item.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            apply();
+        });
+    });
+    if (search) search.addEventListener('input', apply);
 };
 
 // ===== Smooth Scroll =====
@@ -537,6 +637,7 @@ initTyping();
 initParticles();
 initSkills();
 initContactForm();
+initProjectFilters();
 initSmoothScroll();
 
 window.addEventListener('scroll', debounce(function () {

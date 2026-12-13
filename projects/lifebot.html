@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="lifeBot is a personal Telegram finance assistant that uses a local language model and local speech transcription.">
+    <title>lifeBot | Mohammed Osama Bittar</title>
+    <link rel="icon" type="image/png" href="../assets/profile.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html#home" class="logo"><span class="logo-text">Osama Bittar</span><span class="logo-dot">.</span></a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                    <li><a href="../index.html#projects" class="nav-link active" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="../index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="nav-extras">
+                    <button class="lang-toggle" id="langToggle" aria-label="Toggle language"><span class="lang-icon">ع</span></button>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+                    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="case-study">
+        <div class="container">
+            <a class="case-back" href="../index.html#projects" data-en="Back to projects" data-ar="العودة إلى المشاريع">Back to projects</a>
+            <p class="case-kicker" data-en="Personal project · local AI" data-ar="مشروع شخصي · ذكاء محلي">Personal project · local AI</p>
+            <h1>lifeBot</h1>
+            <p class="case-lead" data-en="A private Telegram bot that turns Arabic text or a voice note into a ledger row. It is my own finance assistant, not a product I sell." data-ar="بوت تيليغرام خاص يحوّل نصاً عربياً أو رسالة صوتية إلى سطر في الدفتر. هو مساعد مالي لي، وليس منتجاً أبيعه.">A private Telegram bot that turns Arabic text or a voice note into a ledger row. It is my own finance assistant, not a product I sell.</p>
+            <ul class="case-facts">
+                <li>Python · python-telegram-bot</li>
+                <li>Ollama · Qwen</li>
+                <li>Faster Whisper</li>
+                <li>Excel · openpyxl</li>
+            </ul>
+            <div class="case-grid">
+                <section class="case-panel">
+                    <h2 data-en="From a sentence to a row" data-ar="من جملة إلى سطر">From a sentence to a row</h2>
+                    <div class="flow">
+                        <div class="flow-step"><span class="flow-index">1</span><div><strong data-en="Voice or text" data-ar="صوت أو نص">Voice or text</strong><span data-en="A private chat accepts a message or an audio file. Faster Whisper writes the Arabic transcript on the machine." data-ar="محادثة خاصة تقبل رسالة أو ملفاً صوتياً. Faster Whisper يكتب التفريغ العربي على الجهاز.">A private chat accepts a message or an audio file. Faster Whisper writes the Arabic transcript on the machine.</span></div></div>
+                        <div class="flow-step"><span class="flow-index">2</span><div><strong data-en="Structured money" data-ar="مال منظم">Structured money</strong><span data-en="Ollama extracts the amount, the direction, the currency, and the date. Questions never write a row. The default currency is the Syrian pound." data-ar="Ollama يستخرج المبلغ والاتجاه والعملة والتاريخ. السؤال لا يكتب سطراً. العملة الافتراضية الليرة السورية.">Ollama extracts the amount, the direction, the currency, and the date. Questions never write a row. The default currency is the Syrian pound.</span></div></div>
+                        <div class="flow-step"><span class="flow-index">3</span><div><strong data-en="A workbook you can open" data-ar="ملف يمكن فتحه">A workbook you can open</strong><span data-en="Income, expenses, exchanges, debts, and a monthly budget land in Excel. The bot can undo the last entry and send the file back." data-ar="الدخل والصرف والتصريف والديون وميزانية الشهر تصل إلى Excel. البوت يستطيع التراجع عن آخر حركة وإرسال الملف.">Income, expenses, exchanges, debts, and a monthly budget land in Excel. The bot can undo the last entry and send the file back.</span></div></div>
+                    </div>
+                </section>
+                <section class="case-panel">
+                    <h2 data-en="What I learned from it" data-ar="ماذا تعلمت منه">What I learned from it</h2>
+                    <p data-en="A local model is good at proposing a transaction and bad at being the source of truth. The parser checks amounts, dates, and debt balances before anything is saved. One job runs at a time so Whisper and Ollama do not fight over the CPU." data-ar="النموذج المحلي جيد في اقتراح الحركة وسيئ كمصدر حقيقة. المحلّل يفحص المبالغ والتواريخ وأرصدة الدين قبل الحفظ. مهمة واحدة تعمل كل مرة حتى لا يتزاحم Whisper وOllama على المعالج.">A local model is good at proposing a transaction and bad at being the source of truth. The parser checks amounts, dates, and debt balances before anything is saved. One job runs at a time so Whisper and Ollama do not fight over the CPU.</p>
+                    <p data-en="Fictional note: “صرفت 25 ألف ليرة على الغداء اليوم” becomes one expense row dated today. Nothing on this page is a real personal transaction." data-ar="ملاحظة خيالية: «صرفت 25 ألف ليرة على الغداء اليوم» تصبح سطر صرف بتاريخ اليوم. لا شيء في هذه الصفحة حركة شخصية حقيقية.">Fictional note: “صرفت 25 ألف ليرة على الغداء اليوم” becomes one expense row dated today. Nothing on this page is a real personal transaction.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2026 Mohammed Osama Bittar.</p></div></div></footer>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
