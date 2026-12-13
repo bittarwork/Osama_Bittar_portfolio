@@ -279,13 +279,15 @@
 /* ---- RTL Mobile Fixes ---- */
 @media (max-width: 768px) {
     [dir="rtl"] .nav-menu {
-        left: auto;
-        right: -100%;
-        transition: right var(--transition-base);
+        left: 0;
+        right: auto;
+        transform: translateX(100%);
+        transition: transform var(--transition-base);
     }
 
     [dir="rtl"] .nav-menu.active {
-        right: 0;
+        right: auto;
+        transform: translateX(0);
     }
 
     [dir="rtl"] .hero {

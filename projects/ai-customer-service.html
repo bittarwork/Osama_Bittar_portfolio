@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A locally operated AI customer service and booking system built by Mohammed Osama Bittar.">
+    <title>AI Customer Service | Mohammed Osama Bittar</title>
+    <link rel="icon" type="image/png" href="../assets/profile.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html#home" class="logo"><span class="logo-text">Osama Bittar</span><span class="logo-dot">.</span></a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                    <li><a href="../index.html#projects" class="nav-link active" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="../index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="nav-extras">
+                    <button class="lang-toggle" id="langToggle" aria-label="Toggle language"><span class="lang-icon">ع</span></button>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+                    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="case-study">
+        <div class="container">
+            <a class="case-back" href="../index.html#projects" data-en="Back to projects" data-ar="العودة إلى المشاريع">Back to projects</a>
+            <p class="case-kicker" data-en="Local system · AI and operations" data-ar="نظام محلي · ذكاء وتشغيل">Local system · AI and operations</p>
+            <h1 data-en="AI customer service and booking" data-ar="خدمة عملاء وحجز بالذكاء">AI customer service and booking</h1>
+            <p class="case-lead" data-en="A customer assistant for a Damascus service business. It reads WhatsApp, Instagram, and Messenger in one pipeline, collects a booking, estimates a price in Syrian pounds, and hands the decision to a supervisor. The client name stays off this page." data-ar="مساعد عملاء لنشاط خدمي في دمشق. يقرأ واتساب وإنستغرام وماسنجر في مسار واحد، يجمع الحجز، يقدّر السعر بالليرة السورية، ويترك القرار للمشرف. اسم العميل يبقى خارج هذه الصفحة.">A customer assistant for a Damascus service business. It reads WhatsApp, Instagram, and Messenger in one pipeline, collects a booking, estimates a price in Syrian pounds, and hands the decision to a supervisor. The client name stays off this page.</p>
+            <ul class="case-facts">
+                <li data-en="Runs on the operator’s computer" data-ar="يعمل على جهاز المشغّل">Runs on the operator’s computer</li>
+                <li>Next.js 15 · Prisma · SQLite</li>
+                <li>Ollama · Qwen · Faster Whisper</li>
+                <li data-en="No public cloud deployment" data-ar="بلا نشر سحابي عام">No public cloud deployment</li>
+            </ul>
+
+            <div class="case-grid">
+                <section class="case-panel">
+                    <h2 data-en="Conversation path" data-ar="مسار المحادثة">Conversation path</h2>
+                    <div class="flow">
+                        <div class="flow-step"><span class="flow-index">1</span><div><strong data-en="One inbox" data-ar="صندوق واحد">One inbox</strong><span data-en="WhatsApp arrives through WAHA. Instagram and Messenger arrive through local Matrix bridges. The agent does not know which channel drew the bubble." data-ar="واتساب يصل عبر WAHA. إنستغرام وماسنجر يصلان عبر جسور Matrix محلية. الوكيل لا يعرف أي قناة رسمت الفقاعة.">WhatsApp arrives through WAHA. Instagram and Messenger arrive through local Matrix bridges. The agent does not know which channel drew the bubble.</span></div></div>
+                        <div class="flow-step"><span class="flow-index">2</span><div><strong data-en="Read, then price, then answer" data-ar="قراءة ثم تسعير ثم رد">Read, then price, then answer</strong><span data-en="A local model fills the booking fields one question at a time. A fixed price function sits between the two model calls. Voice notes are transcribed on the machine." data-ar="نموذج محلي يملأ حقول الحجز سؤالاً واحداً كل مرة. دالة سعر ثابتة تقع بين استدعائي النموذج. الرسائل الصوتية تُفرَّغ على الجهاز.">A local model fills the booking fields one question at a time. A fixed price function sits between the two model calls. Voice notes are transcribed on the machine.</span></div></div>
+                        <div class="flow-step"><span class="flow-index">3</span><div><strong data-en="A person confirms" data-ar="شخص يؤكد">A person confirms</strong><span data-en="Complaints, damage, discounts, deposits, and the final booking escalate. The supervisor sees the thread, the missing fields, and the next day’s jobs." data-ar="الشكاوى والتلف والخصم والعربون وتثبيت الحجز تُصعَّد. المشرف يرى الخيط والحقول الناقصة وأعمال اليوم التالي.">Complaints, damage, discounts, deposits, and the final booking escalate. The supervisor sees the thread, the missing fields, and the next day’s jobs.</span></div></div>
+                    </div>
+                </section>
+                <section class="case-panel">
+                    <h2 data-en="Why inference stays local" data-ar="لماذا الاستدلال محلي">Why inference stays local</h2>
+                    <p data-en="Customer messages, addresses, and voice notes should not leave the machine by default. Ollama runs Qwen on localhost. A cloud model is used only when an API key is configured. Speech uses Faster Whisper, also on the machine." data-ar="رسائل العميل والعناوين والملاحظات الصوتية لا تغادر الجهاز افتراضياً. Ollama يشغّل Qwen على الجهاز. النموذج السحابي يُستخدم فقط عند ضبط مفتاح. الصوت يستخدم Faster Whisper على الجهاز أيضاً.">Customer messages, addresses, and voice notes should not leave the machine by default. Ollama runs Qwen on localhost. A cloud model is used only when an API key is configured. Speech uses Faster Whisper, also on the machine.</p>
+                    <p data-en="That keeps the running cost on hardware the business already has, and it keeps the booking draft next to the supervisor dashboard in SQLite." data-ar="هذا يبقي كلفة التشغيل على جهاز يملكه العمل أصلاً، ويبقي مسودة الحجز بجانب لوحة المشرف في SQLite.">That keeps the running cost on hardware the business already has, and it keeps the booking draft next to the supervisor dashboard in SQLite.</p>
+                </section>
+            </div>
+
+            <section class="case-panel">
+                <h2 data-en="Limits, stated plainly" data-ar="الحدود بصراحة">Limits, stated plainly</h2>
+                <ul>
+                    <li data-en="The app listens on localhost. It is not a public production deployment." data-ar="التطبيق يستمع على الجهاز المحلي. هو ليس نشراً إنتاجياً عاماً.">The app listens on localhost. It is not a public production deployment.</li>
+                    <li data-en="Photos and video are ignored. Image understanding is not connected." data-ar="الصور والفيديو تُتجاهل. فهم الصور غير موصول.">Photos and video are ignored. Image understanding is not connected.</li>
+                    <li data-en="The assistant does not confirm a booking by itself. The supervisor does." data-ar="المساعد لا يثبت الحجز وحده. المشرف يفعل.">The assistant does not confirm a booking by itself. The supervisor does.</li>
+                    <li data-en="A fictional example only: a customer asks for a home visit next Thursday, the assistant asks for the neighborhood and the size, then shows an estimate for the supervisor to accept." data-ar="مثال خيالي فقط: زبون يطلب زيارة منزل الخميس القادم، المساعد يسأل عن الحي والمساحة، ثم يعرض تقديراً ليقبله المشرف.">A fictional example only: a customer asks for a home visit next Thursday, the assistant asks for the neighborhood and the size, then shows an estimate for the supervisor to accept.</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2026 Mohammed Osama Bittar.</p></div></div></footer>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 {
   "name": "osama-bittar-portfolio",
   "version": "1.0.0",
-  "description": "Professional portfolio website for Osama Bittar - Full Stack Developer specializing in MERN Stack",
+  "description": "Portfolio of Mohammed Osama Bittar, software engineer and founder of Deltra Academy.",
   "main": "index.html",
   "scripts": {
     "start": "npx live-server",
@@ -20,16 +20,16 @@
     "nodejs"
   ],
   "author": {
-    "name": "Osama Bittar",
+    "name": "Mohammed Osama Bittar",
     "email": "bittar.work@gmail.com",
-    "url": "https://bittarov.com"
+    "url": "https://bittarwork.github.io/Osama_Bittar_portfolio/"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bittarwork/portfolio"
+    "url": "https://github.com/bittarwork/Osama_Bittar_portfolio.git"
   },
-  "homepage": "https://bittarwork.github.io/portfolio",
+  "homepage": "https://bittarwork.github.io/Osama_Bittar_portfolio/",
   "devDependencies": {
     "live-server": "^1.2.2"
   }

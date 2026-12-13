@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Deltra Academy case study. Mohammed Osama Bittar designed, built, and operates the academy platform.">
+    <title>Deltra Academy | Mohammed Osama Bittar</title>
+    <link rel="icon" type="image/png" href="../assets/profile.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html#home" class="logo">
+                    <span class="logo-text">Osama Bittar</span>
+                    <span class="logo-dot">.</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                    <li><a href="../index.html#projects" class="nav-link active" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="../index.html#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
+                    <li><a href="../index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="nav-extras">
+                    <button class="lang-toggle" id="langToggle" aria-label="Toggle language"><span class="lang-icon">ع</span></button>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+                    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="case-study">
+        <div class="container">
+            <a class="case-back" href="../index.html#projects" data-en="Back to projects" data-ar="العودة إلى المشاريع">Back to projects</a>
+            <p class="case-kicker" data-en="Flagship product · EdTech" data-ar="المنتج الرئيسي · تعليم">Flagship product · EdTech</p>
+            <h1>Deltra Academy</h1>
+            <p class="case-lead" data-en="I founded Deltra Academy and built the software that runs it: admissions, teaching, live classes, assessment, finance, and the public site. It is one institute’s operating system, not a course marketplace." data-ar="أسست دلتر أكاديمي وبنيت البرنامج الذي يديرها: القبول، التدريس، الصفوف المباشرة، التقييم، المالية، والموقع العام. هو نظام تشغيل لمعهد واحد، وليس سوق دورات.">I founded Deltra Academy and built the software that runs it: admissions, teaching, live classes, assessment, finance, and the public site. It is one institute’s operating system, not a course marketplace.</p>
+            <ul class="case-facts">
+                <li data-en="Founder and software engineer" data-ar="المؤسس ومهندس البرمجيات">Founder and software engineer</li>
+                <li>React 19 · Vite · TypeScript</li>
+                <li>NestJS · Prisma · PostgreSQL</li>
+                <li>BigBlueButton · Docker · GitHub Actions</li>
+            </ul>
+
+            <div class="case-grid">
+                <section class="case-panel">
+                    <h2 data-en="The operating problem" data-ar="المسألة التشغيلية">The operating problem</h2>
+                    <p data-en="An academy needs one place for the catalog, cohorts, placement, live sessions, exams, certificates, and money. Splitting that across spreadsheets and generic tools breaks attendance, billing, and who is allowed to see a student record." data-ar="الأكاديمية تحتاج مكاناً واحداً للكتالوج والدفعات وتحديد المستوى والجلسات المباشرة والاختبارات والشهادات والمال. توزيع ذلك على جداول وأدوات عامة يكسر الحضور والفوترة ومن يحق له رؤية سجل الطالب.">An academy needs one place for the catalog, cohorts, placement, live sessions, exams, certificates, and money. Splitting that across spreadsheets and generic tools breaks attendance, billing, and who is allowed to see a student record.</p>
+                    <p data-en="I owned the product decisions and the implementation: the data model, the APIs, the role dashboards, the virtual classroom integration, and the deployment path to a VPS." data-ar="ملكت قرارات المنتج والتنفيذ: نموذج البيانات، والواجهات البرمجية، ولوحات الأدوار، وربط الصف الافتراضي، ومسار النشر إلى خادم VPS.">I owned the product decisions and the implementation: the data model, the APIs, the role dashboards, the virtual classroom integration, and the deployment path to a VPS.</p>
+                </section>
+                <section class="case-panel">
+                    <h2 data-en="How the system is split" data-ar="كيف ينقسم النظام">How the system is split</h2>
+                    <svg class="arch" viewBox="0 0 360 280" role="img" aria-labelledby="deltraArchTitle">
+                        <title id="deltraArchTitle">Deltra Academy architecture</title>
+                        <rect x="20" y="16" width="320" height="52" rx="12" fill="none" stroke="#6366f1" stroke-width="2"/>
+                        <text x="180" y="46" text-anchor="middle" data-en="React, Vite, Arabic RTL" data-ar="React وVite وواجهة عربية">React, Vite, Arabic RTL</text>
+                        <rect x="20" y="92" width="320" height="52" rx="12" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+                        <text x="180" y="122" text-anchor="middle">NestJS API · roles · audit</text>
+                        <rect x="20" y="168" width="150" height="52" rx="12" fill="none" stroke="#10b981" stroke-width="2"/>
+                        <text x="95" y="198" text-anchor="middle">PostgreSQL</text>
+                        <rect x="190" y="168" width="150" height="52" rx="12" fill="none" stroke="#10b981" stroke-width="2"/>
+                        <text x="265" y="198" text-anchor="middle">BigBlueButton</text>
+                        <rect x="20" y="232" width="320" height="36" rx="12" fill="none" stroke="#64748b" stroke-width="2"/>
+                        <text x="180" y="255" text-anchor="middle">Docker · GitHub Actions · VPS</text>
+                    </svg>
+                </section>
+            </div>
+
+            <div class="case-grid">
+                <section class="case-panel">
+                    <h2 data-en="What is implemented" data-ar="ما هو مبني">What is implemented</h2>
+                    <ul>
+                        <li data-en="Eight roles, a permission matrix, an audit log, and a second login step for sensitive roles." data-ar="ثمانية أدوار، ومصفوفة صلاحيات، وسجل تدقيق، وخطوة دخول ثانية للأدوار الحساسة.">Eight roles, a permission matrix, an audit log, and a second login step for sensitive roles.</li>
+                        <li data-en="Departments, tracks, courses, cohorts, enrollment, and coordinator-led placement. Students do not self-register." data-ar="أقسام ومسارات ومقررات ودفعات وتسجيل، وتحديد مستوى بإشراف المنسق. الطالب لا يسجّل نفسه.">Departments, tracks, courses, cohorts, enrollment, and coordinator-led placement. Students do not self-register.</li>
+                        <li data-en="Live classes through BigBlueButton, with attendance, session lifecycle, and recording handling." data-ar="صفوف مباشرة عبر BigBlueButton، مع الحضور ودورة حياة الجلسة والتعامل مع التسجيلات.">Live classes through BigBlueButton, with attendance, session lifecycle, and recording handling.</li>
+                        <li data-en="Exams, assignments, grading, and certificates that can be checked from the public site." data-ar="اختبارات وواجبات ودرجات وشهادات يمكن التحقق منها من الموقع العام.">Exams, assignments, grading, and certificates that can be checked from the public site.</li>
+                        <li data-en="Invoices, installments, payments, refunds, expenses, and instructor pay. Student billing is in Syrian pounds or euros." data-ar="فواتير وأقساط ومدفوعات واسترداد ومصاريف وأجر المدرس. فوترة الطالب بالليرة السورية أو اليورو.">Invoices, installments, payments, refunds, expenses, and instructor pay. Student billing is in Syrian pounds or euros.</li>
+                        <li data-en="A public site and content studio, in-app notifications, email, and WhatsApp operational messages." data-ar="موقع عام واستوديو محتوى، وإشعارات داخل التطبيق، وبريد، ورسائل واتساب تشغيلية.">A public site and content studio, in-app notifications, email, and WhatsApp operational messages.</li>
+                        <li data-en="An optional content assistant that calls an OpenAI-compatible API only when that integration is switched on." data-ar="مساعد محتوى اختياري يستدعي واجهة متوافقة مع OpenAI فقط عندما يُفعَّل هذا الربط.">An optional content assistant that calls an OpenAI-compatible API only when that integration is switched on.</li>
+                    </ul>
+                </section>
+                <section class="case-panel">
+                    <h2 data-en="Decisions I would keep" data-ar="قرارات أبقيها">Decisions I would keep</h2>
+                    <ul>
+                        <li data-en="One TypeScript monorepo so the web app and the API share the role model." data-ar="مستودع TypeScript واحد حتى تشارك الواجهة والواجهة البرمجية نموذج الأدوار.">One TypeScript monorepo so the web app and the API share the role model.</li>
+                        <li data-en="PostgreSQL as the system of record, with Prisma migrations instead of ad-hoc schema edits." data-ar="PostgreSQL هو سجل النظام، مع ترحيلات Prisma بدل تعديل المخطط يدوياً.">PostgreSQL as the system of record, with Prisma migrations instead of ad-hoc schema edits.</li>
+                        <li data-en="The classroom server stays separate. The API creates and closes sessions; it does not pretend to be the media server." data-ar="خادم الصف يبقى منفصلاً. الواجهة البرمجية تنشئ الجلسات وتغلقها، ولا تتظاهر أنها خادم الوسائط.">The classroom server stays separate. The API creates and closes sessions; it does not pretend to be the media server.</li>
+                        <li data-en="Deployment is a GitHub Actions job that ships the Docker setup to the VPS. I still maintain that path myself." data-ar="النشر مهمة GitHub Actions تشحن إعداد Docker إلى الـ VPS. ما زلت أصون هذا المسار بنفسي.">Deployment is a GitHub Actions job that ships the Docker setup to the VPS. I still maintain that path myself.</li>
+                    </ul>
+                    <p class="case-note" data-en="The public website is https://deltra-academy.com. This page does not claim that availability was rechecked at the moment you opened it, and it does not publish server addresses or the private source repository." data-ar="الموقع العام هو https://deltra-academy.com. هذه الصفحة لا تدّعي أن التوفر أُعيد فحصه لحظة فتحها، ولا تنشر عناوين الخوادم أو مستودع المصدر الخاص.">The public website is https://deltra-academy.com. This page does not claim that availability was rechecked at the moment you opened it, and it does not publish server addresses or the private source repository.</p>
+                    <div class="project-actions">
+                        <a class="btn btn-primary" href="https://deltra-academy.com" target="_blank" rel="noopener">deltra-academy.com</a>
+                        <a class="btn btn-outline" href="../index.html#contact" data-en="Work with me" data-ar="اعمل معي">Work with me</a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-en="© 2026 Mohammed Osama Bittar." data-ar="© 2026 محمد أسامة بيطار.">&copy; 2026 Mohammed Osama Bittar.</p>
+            </div>
+        </div>
+    </footer>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
